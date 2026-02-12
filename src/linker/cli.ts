@@ -183,6 +183,3 @@ export async function runLinkerCli(args: string[]): Promise<void> {
     process.exitCode = 1;
   }
 }
-
-// Run CLI when executed directly
-runLinkerCli(process.argv.slice(2));
